@@ -1,0 +1,1731 @@
+[2026-01-19 17:17:21] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+[TextContent(type='text', text='The sites robots.txt (https://www.zhipin.com/robots.txt), specifies that autonomous fetching of this page is not allowed, <useragent>ModelContextProtocol/1.0 (Autonomous; +https://github.com/modelcontextprotocol/servers)</useragent>\n<url>https://www.zhipin.com/web/geek/jobs?query=agent%E5%BC%80%E5%8F%91%E5%B8%88&city=100010000</url><robots>\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: Jobuispider\nDisallow: /\n\nUser-agent: *\nDisallow: /*?query=*\nDisallow: /*?ka=*\nDisallow: /*?sid=*\nDisallow: /*.js*\nDisallow: /job_detail/l*.html\nDisallow: *?position=*\nDisallow: *?city=*\nDisallow: *?experience=*\nDisallow: *?salary=*\nDisallow: *?degree=*\nDisallow: /sem/*\nDisallow: /user/sem*\nDisallow: *?period=*\nDisallow: /wapi/zpaso/*/sem*\nDisallow: /brand/*\nDisallow: /wapi/zppassport/get/zpToken*\nDisallow: /wapi/zpchat/wechat/hasBadge*\nDisallow: /wapi/zpitem/web/geekVip/getSubscribeYellow*\nDisallow: /wapi/zpuser/countryCode*\nDisallow: *?from=*\nDisallow: /?ivk_sa=*\nDisallow: /*?key=*\nDisallow: /?scity=*\nDisallow: /?page=*\nDisallow: /web/boss/*\nDisallow: /web/geek/guide*\nDisallow: /web/geek/recommend*\nDisallow: /*?medium=*\nDisallow: /*?ref=*\nDisallow: /*?frozen=*\nDisallow: /web/geek/job-recommend*\nDisallow: *?utm_source=*\nDisallow: *?pkn=*\nDisallow: *?amp=*\nDisallow: *?category_path=*\nDisallow: *?eqid=*\nDisallow: *?key2=*\nDisallow: /*?*\nDisallow: *?seoRefer=*\nDisallow: /job_pk/*\n\n</robots>\nThe assistant must let the user know that it failed to view the page. The assistant may provide further guidance based on the above information.\nThe assistant can tell the user that they can try manually fetching the page by using the fetch prompt within their UI.', annotations=None, meta=None)]
+==================================================
+[2026-01-19 17:17:23] NODE: analyze_node | LLM_RESPONSE:
+```json
+{
+    "skills": []
+}
+```
+==================================================
+[2026-01-19 17:18:46] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+[TextContent(type='text', text='Contents of https://www.zhipin.com/web/geek/jobs?query=agent%E5%BC%80%E5%8F%91%E5%B8%88&city=100010000:\n加载中，请稍候', annotations=None, meta=None)]
+==================================================
+[2026-01-19 17:18:48] NODE: analyze_node | LLM_RESPONSE:
+很抱歉，我无法访问外部链接或实时抓取数据。如果您能提供具体的职位描述文本，我将能够帮助您分析其中的技术栈、工具和技能，并计算每个技能的权重。请将职位描述的文本内容粘贴到这里。
+==================================================
+[2026-01-19 17:30:46] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+### Result
+Error: browserType.launchPersistentContext: Chromium distribution 'chrome' is not found at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+Run "npx playwright install chrome"
+
+==================================================
+[2026-01-19 17:30:49] NODE: analyze_node | LLM_RESPONSE:
+根据提供的 JD 样本数据，我无法从中提取任何技术栈、工具或技能的信息，因为样本数据中没有包含任何相关的职位描述内容。请提供完整的职位描述文本，以便我能够执行所需的分析和统计。
+==================================================
+[2026-01-19 17:34:33] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+### Page state
+- Page URL: https://www.zhipin.com/web/geek/jobs?query=agent%E5%BC%80%E5%8F%91%E5%B8%88&city=100010000
+- Page Title: 「全国招聘」-2026年全国人才招聘信息 - BOSS直聘
+- Page Snapshot:
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "BOSS直聘" [ref=e6] [cursor=pointer]:
+          - /url: https://www.zhipin.com/
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: https://www.zhipin.com/foshan/
+          - listitem [ref=e11]:
+            - link "职位" [ref=e12] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/geek/jobs
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "公司" [ref=e15] [cursor=pointer]:
+                - /url: https://www.zhipin.com/gongsi/
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link "校园" [ref=e18] [cursor=pointer]:
+                - /url: https://www.zhipin.com/school/
+            - listitem [ref=e20]:
+              - link "海归" [ref=e21] [cursor=pointer]:
+                - /url: https://www.zhipin.com/returnee_jobs/
+          - listitem [ref=e22]:
+            - link "APP" [ref=e23] [cursor=pointer]:
+              - /url: https://app.zhipin.com/
+          - listitem [ref=e24]:
+            - link "有了" [ref=e25] [cursor=pointer]:
+              - /url: https://youle.zhipin.com/recommend/selected/
+          - listitem [ref=e26]:
+            - link "海外" [ref=e27] [cursor=pointer]:
+              - /url: https://www.zhipin.com/overseas/
+          - listitem [ref=e28]:
+            - link "无障碍专区" [ref=e29] [cursor=pointer]:
+              - /url: https://www.zhipin.com/accessible_job/
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - link "我要招聘" [ref=e33] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=1
+            - link "我要找工作" [ref=e34] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=0
+          - link "登录/注册" [ref=e35] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/user/
+      - text: 
+    - generic [ref=e36]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - link "推荐" [ref=e40] [cursor=pointer]:
+            - /url: javascript:;
+          - link "添加求职期望" [ref=e42] [cursor=pointer]:
+            - /url: javascript:;
+            - text: 添加求职期望
+        - generic [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e48]:
+            - textbox "搜索职位、公司" [ref=e50]: agent开发师
+            - link "地图" [ref=e51] [cursor=pointer]:
+              - /url: javascript:;
+            - link "搜索" [ref=e52] [cursor=pointer]:
+              - /url: javascript:;
+      - generic [ref=e54]:
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: 
+          - generic [ref=e57]: 全国
+        - generic [ref=e60] [cursor=pointer]: 职位类型
+        - generic [ref=e61]:
+          - generic [ref=e63] [cursor=pointer]: 求职类型
+          - text:   
+        - generic [ref=e64]:
+          - generic [ref=e66] [cursor=pointer]: 薪资待遇
+          - text:       
+        - generic [ref=e67]:
+          - generic [ref=e69] [cursor=pointer]: 工作经验
+          - text:         
+        - generic [ref=e70]:
+          - generic [ref=e72] [cursor=pointer]: 学历要求
+          - text:        
+        - generic [ref=e73]:
+          - generic [ref=e75] [cursor=pointer]: 公司行业
+          - text:                                                                                                                                                 
+        - generic [ref=e76]:
+          - generic [ref=e78] [cursor=pointer]: 公司规模
+          - text:       
+        - generic [ref=e79]:
+          - generic [ref=e81] [cursor=pointer]: 融资阶段
+          - text:         
+        - link "清空" [ref=e82] [cursor=pointer]:
+          - /url: javascript:;
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - img [ref=e90]
+            - generic [ref=e91]:
+              - heading "微信扫码实时获知新职位" [level=3] [ref=e92]
+              - paragraph [ref=e93]:
+                - text: 订阅【
+                - emphasis [ref=e94]: agent开发师
+                - text: 】求职快人一步
+            - link [ref=e95] [cursor=pointer]:
+              - /url: javascript:;
+            - generic [ref=e98]:
+              - paragraph [ref=e99]: 职位更新提醒
+              - paragraph [ref=e100]: 新岗位已上线，找工作、快人一步
+              - generic [ref=e101]:
+                - generic [ref=e102]: 职位名称：agent开发师
+                - generic [ref=e103]: 所在行业：点击查看
+                - generic [ref=e104]: 发布时间：2026年01月19日
+                - generic [ref=e105]: 备注：全国
+          - list [ref=e106]:
+            - listitem [ref=e109] [cursor=pointer]:
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - link "AI Agent JAVA开发技术架构师" [ref=e112]:
+                    - /url: /job_detail/25bb28fbf2ad3bf103V_09q6EVVW.html
+                  - generic [ref=e113]: -K·薪
+                - list [ref=e114]:
+                  - listitem [ref=e115]: 3-5年
+                  - listitem [ref=e116]: 本科
+              - generic [ref=e117]:
+                - link "蚂蚁集团" [ref=e118]:
+                  - /url: /gongsi/4685d74590e9bc881nV43N-4EVo~.html?from=top-card
+                  - img [ref=e120]
+                  - generic [ref=e121]: 蚂蚁集团
+                - generic [ref=e122]: 北京·海淀区·魏公村
+            - listitem [ref=e125] [cursor=pointer]:
+              - generic [ref=e126]:
+                - generic [ref=e127]:
+                  - link "后端开发工程师（AI Agent研发方向）" [ref=e128]:
+                    - /url: /job_detail/b611ce793c4c44e103N82di4FVpQ.html
+                  - generic [ref=e129]: -K
+                - list [ref=e130]:
+                  - listitem [ref=e131]: 5-10年
+                  - listitem [ref=e132]: 本科
+              - generic [ref=e133]:
+                - link "鲸海拾贝" [ref=e134]:
+                  - /url: /gongsi/94a8466957054b9d1HBy3Nu1FVQ~.html?from=top-card
+                  - img [ref=e136]
+                  - generic [ref=e138]: 鲸海拾贝
+                - generic [ref=e139]: 厦门·湖里区·禾山
+            - listitem [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]:
+                - generic [ref=e144]:
+                  - link "AI agent 开发" [ref=e145]:
+                    - /url: /job_detail/7e573a3f72f5e25c03J739u1ElRT.html
+                  - generic [ref=e146]: -K
+                - list [ref=e147]:
+                  - listitem [ref=e148]: 经验不限
+                  - listitem [ref=e149]: 学历不限
+              - generic [ref=e150]:
+                - link "高帆破浪" [ref=e151]:
+                  - /url: /gongsi/618b61dfe92f798d1XV829y8FVc~.html?from=top-card
+                  - img [ref=e153]
+                  - generic [ref=e155]: 高帆破浪
+                - generic [ref=e156]: 杭州·余杭区·仓前
+            - listitem [ref=e159] [cursor=pointer]:
+              - generic [ref=e160]:
+                - generic [ref=e161]:
+                  - link "Agent 服务端开发实习生（AI Agent ）" [ref=e162]:
+                    - /url: /job_detail/0404181b8693ac2303B73tm4F1ZX.html
+                  - generic [ref=e163]: -元/天
+                - list [ref=e164]:
+                  - listitem [ref=e165]: 4天/周
+                  - listitem [ref=e166]: 3个月
+                  - listitem [ref=e167]: 本科
+              - generic [ref=e168]:
+                - link "MiniMax" [ref=e169]:
+                  - /url: /gongsi/2c7c394fdf91db2d1XR42dy0EFo~.html?from=top-card
+                  - img [ref=e171]
+                  - generic [ref=e173]: MiniMax
+                - generic [ref=e174]: 上海·徐汇区·漕河泾
+            - listitem [ref=e177] [cursor=pointer]:
+              - generic [ref=e178]:
+                - generic [ref=e179]:
+                  - link "AI Agent 开发工程师（数据湖+AI Agent ）" [ref=e180]:
+                    - /url: /job_detail/3296b4b054e4c7660nV62dW6FlpT.html
+                  - generic [ref=e181]: -K
+                - list [ref=e182]:
+                  - listitem [ref=e183]: 1-3年
+                  - listitem [ref=e184]: 硕士
+              - generic [ref=e185]:
+                - link "京东集团" [ref=e186]:
+                  - /url: /gongsi/33e052361693f8371nF-3d25.html?from=top-card
+                  - img [ref=e188]
+                  - generic [ref=e190]: 京东集团
+                - generic [ref=e191]: 北京·通州区·马驹桥
+            - listitem [ref=e194] [cursor=pointer]:
+              - generic [ref=e195]:
+                - generic [ref=e196]:
+                  - link "Agent 开发工程师" [ref=e197]:
+                    - /url: /job_detail/9ae6a528c790e0a1031-2dy0FFVU.html
+                  - generic [ref=e198]: -K
+                - list [ref=e199]:
+                  - listitem [ref=e200]: 1-3年
+                  - listitem [ref=e201]: 本科
+              - generic [ref=e202]:
+                - link "陕西天枢宇辉信息科技" [ref=e203]:
+                  - /url: /gongsi/0d617c1f1e2534a803B_09q7GFA~.html?from=top-card
+                  - img [ref=e205]
+                  - generic [ref=e206]: 陕西天枢宇辉信息科技
+                - generic [ref=e207]: 西安·未央区·文景路
+            - listitem [ref=e210] [cursor=pointer]:
+              - generic [ref=e211]:
+                - generic [ref=e212]:
+                  - link "Agent 开发工程师/高级工程师" [ref=e213]:
+                    - /url: /job_detail/911369fd6bca09260nR93di_EFNS.html
+                  - generic [ref=e214]: -K·薪
+                - list [ref=e215]:
+                  - listitem [ref=e216]: 经验不限
+                  - listitem [ref=e217]: 硕士
+              - generic [ref=e218]:
+                - link "SenseTime" [ref=e219]:
+                  - /url: /gongsi/479e410ee2aff0d21nx8294~.html?from=top-card
+                  - img [ref=e221]
+                  - generic [ref=e222]: SenseTime
+                - generic [ref=e223]: 上海·徐汇区·漕河泾
+            - listitem [ref=e226] [cursor=pointer]:
+              - generic [ref=e227]:
+                - generic [ref=e228]:
+                  - link "Agent 开发工程师" [ref=e229]:
+                    - /url: /job_detail/182c8f299488d49603F62t6-FFtZ.html
+                  - generic [ref=e230]: -K·薪
+                - list [ref=e231]:
+                  - listitem [ref=e232]: 3-5年
+                  - listitem [ref=e233]: 本科
+              - generic [ref=e234]:
+                - link "杭州斑头雁智能科技" [ref=e235]:
+                  - /url: /gongsi/33b3048653d498991n1-0t69EVc~.html?from=top-card
+                  - img [ref=e237]
+                  - generic [ref=e239]: 杭州斑头雁智能科技
+                - generic [ref=e240]: 杭州·余杭区·仓前
+            - listitem [ref=e243] [cursor=pointer]:
+              - generic [ref=e244]:
+                - generic [ref=e245]:
+                  - link "远程办公- 前端开发（Next.js+AI Agent ）" [ref=e246]:
+                    - /url: /job_detail/3d48dcaee7b4da68031739y6EFRX.html
+                  - generic [ref=e247]: -K
+                - list [ref=e248]:
+                  - listitem [ref=e249]: 3-5年
+                  - listitem [ref=e250]: 本科
+              - generic [ref=e251]:
+                - link "南京白利度科技" [ref=e252]:
+                  - /url: /gongsi/49883974d93e0f881XZ80961E1o~.html?from=top-card
+                  - img [ref=e254]
+                  - generic [ref=e255]: 南京白利度科技
+                - generic [ref=e256]: 上海·浦东新区·陆家嘴
+            - listitem [ref=e259] [cursor=pointer]:
+              - generic [ref=e260]:
+                - generic [ref=e261]:
+                  - link "Agent 框架开发工程师" [ref=e262]:
+                    - /url: /job_detail/3958f51a25c693d41Hd_3dS5F1pS.html
+                  - generic [ref=e263]: -K
+                - list [ref=e264]:
+                  - listitem [ref=e265]: 10年以上
+                  - listitem [ref=e266]: 本科
+              - generic [ref=e267]:
+                - link "北京众互意联技术" [ref=e268]:
+                  - /url: /gongsi/01fecfbf99c1da051HZ83Ny7EFY~.html?from=top-card
+                  - img [ref=e270]
+                  - generic [ref=e271]: 北京众互意联技术
+                - generic [ref=e272]: 北京·海淀区·苏州桥
+            - listitem [ref=e275] [cursor=pointer]:
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - link "agent 应用开发专家" [ref=e278]:
+                    - /url: /job_detail/016f09debca5d0c603N8392-FVFQ.html
+                  - generic [ref=e279]: -K·薪
+                - list [ref=e280]:
+                  - listitem [ref=e281]: 5-10年
+                  - listitem [ref=e282]: 本科
+              - generic [ref=e283]:
+                - link "Keep" [ref=e284]:
+                  - /url: /gongsi/6cd250243c0c51681nRz3dw~.html?from=top-card
+                  - img [ref=e286]
+                  - generic [ref=e288]: Keep
+                - generic [ref=e289]: 北京·朝阳区·望京
+            - listitem [ref=e292] [cursor=pointer]:
+              - generic [ref=e293]:
+                - generic [ref=e294]:
+                  - link "Agent 前端开发工程师" [ref=e295]:
+                    - /url: /job_detail/4691fd51189a25fd03Fy2tS5EltR.html
+                  - generic [ref=e296]: -K·薪
+                - list [ref=e297]:
+                  - listitem [ref=e298]: 1年以内
+                  - listitem [ref=e299]: 本科
+              - generic [ref=e300]:
+                - link "LiblibAl" [ref=e301]:
+                  - /url: /gongsi/02b87e24475aee831XN_39y4FlQ~.html?from=top-card
+                  - img [ref=e303]
+                  - generic [ref=e304]: LiblibAl
+                - generic [ref=e305]: 上海·徐汇区·漕河泾
+            - listitem [ref=e308] [cursor=pointer]:
+              - generic [ref=e309]:
+                - generic [ref=e310]:
+                  - link "AI agent 后台开发-GO" [ref=e311]:
+                    - /url: /job_detail/af9af7f91a5ce7bd03J93tW-EVpW.html
+                  - generic [ref=e312]: -K·薪
+                - list [ref=e313]:
+                  - listitem [ref=e314]: 1-3年
+                  - listitem [ref=e315]: 本科
+              - generic [ref=e316]:
+                - link "腾讯" [ref=e317]:
+                  - /url: /gongsi/64bfe11d3d8b5b6e1XV629u4F1A~.html?from=top-card
+                  - img [ref=e319]
+                  - generic [ref=e321]: 腾讯
+                - generic [ref=e322]: 深圳·南山区·科技园
+            - listitem [ref=e325] [cursor=pointer]:
+              - generic [ref=e326]:
+                - generic [ref=e327]:
+                  - link "Agent Java开发工程师" [ref=e328]:
+                    - /url: /job_detail/851df8082c119cba03x80tu0FVpZ.html
+                  - generic [ref=e329]: -K·薪
+                - list [ref=e330]:
+                  - listitem [ref=e331]: 3-5年
+                  - listitem [ref=e332]: 本科
+              - generic [ref=e333]:
+                - link "京东世纪贸易有限公司" [ref=e334]:
+                  - /url: /gongsi/af6c91fc7c3e444d0XNz2ty7.html?from=top-card
+                  - img [ref=e336]
+                  - generic [ref=e338]: 京东世纪贸易有限公司
+                - generic [ref=e339]: 北京
+            - listitem [ref=e342] [cursor=pointer]:
+              - generic [ref=e343]:
+                - generic [ref=e344]:
+                  - link "Agent 开发工程师" [ref=e345]:
+                    - /url: /job_detail/6e948f028aaec09b03x73t21EVFU.html
+                  - generic [ref=e346]: -K
+                - list [ref=e347]:
+                  - listitem [ref=e348]: 1-3年
+                  - listitem [ref=e349]: 本科
+              - generic [ref=e350]:
+                - link "月边星网络" [ref=e351]:
+                  - /url: /gongsi/e59fcfcd7272c9ff1XR_3NW5EFc~.html?from=top-card
+                  - img [ref=e353]
+                  - generic [ref=e355]: 月边星网络
+                - generic [ref=e356]: 北京·昌平区·天通苑
+          - generic [ref=e357]:
+            - generic [ref=e358]:
+              - text: 登录账号，查看更多好职位
+              - link "立即登录" [ref=e359] [cursor=pointer]:
+                - /url: javascript:;
+            - img [ref=e360]
+        - generic [ref=e361]:
+          - generic [ref=e363]:
+            - generic [ref=e364]: 想要什么工作
+            - generic [ref=e365]: 添加后将推荐出准确职位
+            - generic [ref=e366] [cursor=pointer]: 添加求职意向
+          - generic [ref=e367]:
+            - generic [ref=e368]:
+              - generic [ref=e369]:
+                - generic [ref=e370]:
+                  - generic [ref=e371]: AI Agent JAVA开发技术架构师
+                  - generic [ref=e372]: -K·薪
+                - list [ref=e373]:
+                  - listitem [ref=e374]:
+                    - link "北京" [ref=e375] [cursor=pointer]:
+                      - /url: /c101010100/
+                  - listitem [ref=e376]:
+                    - generic [ref=e377]: 3-5年
+                  - listitem [ref=e378]:
+                    - generic [ref=e379]: 本科
+              - generic [ref=e380]:
+                - link "收藏" [ref=e381] [cursor=pointer]:
+                  - /url: javascript:;
+                - link "立即沟通" [ref=e382] [cursor=pointer]:
+                  - /url: javascript:;
+            - generic [ref=e383]:
+              - generic [ref=e384]:
+                - link "举报" [ref=e385] [cursor=pointer]:
+                  - /url: javascript:;
+                - link "微信扫码分享" [ref=e387] [cursor=pointer]:
+                  - /url: javascript:;
+              - heading "职位描述" [level=3] [ref=e388]
+              - list [ref=e389]:
+                - listitem [ref=e390]: 智能体
+                - listitem [ref=e391]: Java
+                - listitem [ref=e392]: Agent
+                - listitem [ref=e393]: 深度学习
+                - listitem [ref=e394]: AI
+                - listitem [ref=e395]: 人工智能
+                - listitem [ref=e396]: 架构设计经验
+                - listitem [ref=e397]: Python
+              - paragraph [ref=e398]: 岗位职 责： 1、根 据客户业务需求场景，参 与落地AI PaaS与场 景agent，包括但 不限于Agent引擎开发、知识库对接、检索增强、Prompt、Workflow、记忆模块的设计和开发 2、跟踪最新的LLM Agent技术发展动态，探索和跟进前沿技术，根据AI业务应用场景需求设计方案，推动方案落地。 3、持续探索在金融场景下，利用AI能力与研发、算法、产品团队一起提升产品服务体验与工程效率，满足不同客户需求。 4、跟踪最新的AI技术和大模型发展趋势，不断探索并引入新技术以提升产品服务竞争力。 5、基于蚂蚁数科AI相关产品，结合行业情况、市场需求，及时把握商业化落地的机会，引导客户，拉通内部资源引领技术、业务发展。 任职要求： 1、本科及以上学历，计算机、人工智能、软件工程、数学等相关专业，3年以上工作经验。 2、精通 Python、Java 等一种或多种主流开发语言，熟练掌握至少一种常用深度学习框架，像 Paddle、Pytorch、Tensorflow、Mxnet、Caffe 等。熟悉大模型训练、对大规模预训练模型和下游应用，有深入实践者优先。有了解 LLMs 算法、prompt 工程、RAG 策略、大模型微调或智能 Agent 开发经验。 3、对 AIGC、生成式大模型等新技术有深刻理解，熟悉大模型训练的流程与过程工具，可以基于工具链、应用平台实现大模型的训练（SFT、post pretrain）、agent 搭建，有实操经验。 4、ToB 领域有落地项目经验优先，具备良好的沟通能力、团队合作精神、独立思考能力、敬业精神、抗压能力，参与需求调研，业务分析，方案拆解和文档能力优秀，具备方案演讲能力，能够与客户各层级对话。 5、有金融、基金，理财行业经验者优先。
+              - generic [ref=e399]:
+                - img [ref=e401]
+                - generic [ref=e402]:
+                  - heading "王先生 今日活跃" [level=2] [ref=e403]:
+                    - text: 王先生
+                    - generic [ref=e405]: 今日活跃
+                  - generic [ref=e406]: 蚂蚁集团 · 团队Leader
+                - generic [ref=e407] [cursor=pointer]:
+                  - text: 去App
+                  - text: 与BOSS随时沟通
+                  - generic [ref=e408]:
+                    - img [ref=e410]
+                    - generic [ref=e411]:
+                      - text: 前往App
+                      - text: 与BOSS随时沟通
+              - generic [ref=e412]:
+                - text: 工作地址
+                - paragraph [ref=e413]: 北京海淀区蚂蚁T空间东塔
+                - generic [ref=e414] [cursor=pointer]:
+                  - img "北京海淀区蚂蚁T空间东塔" [ref=e510]
+                  - paragraph [ref=e415]: 点击查看地图
+              - link "查看更多信息" [ref=e416] [cursor=pointer]:
+                - /url: /job_detail/25bb28fbf2ad3bf103V_09q6EVVW.html?securityId=dCNrpaGib6o6t-a1L_fsj8a1LseC4tjpfQrVW_cJnM8It_mt7KE3-CI5y5fqvMYDnbPyH2MQickz4qWWLVgsiWyBQNrRHYIRyp4CSbMj4ZBdaTcevLKise6WNQXcKTtQ
+          - generic [ref=e417]:
+            - generic [ref=e418]: 求职工具
+            - generic [ref=e419]:
+              - link [ref=e421] [cursor=pointer]:
+                - /url: https://cv.zhipin.com/job/
+              - link [ref=e423] [cursor=pointer]:
+                - /url: /salaryxc/
+                - img [ref=e424]
+          - generic [ref=e425]:
+            - list [ref=e426]:
+              - listitem [ref=e427] [cursor=pointer]: 热门职位
+              - listitem [ref=e428] [cursor=pointer]: 热门城市
+              - listitem [ref=e429] [cursor=pointer]: 热门企业
+              - listitem [ref=e430] [cursor=pointer]: 附近城市
+            - generic [ref=e431]:
+              - link "会籍顾问招聘" [ref=e432] [cursor=pointer]:
+                - /url: /p210610/
+              - link "IT咨询顾问招聘" [ref=e433] [cursor=pointer]:
+                - /url: /p260104/
+              - link "洗碗工招聘" [ref=e434] [cursor=pointer]:
+                - /url: /p290217/
+              - link "保险顾问招聘" [ref=e435] [cursor=pointer]:
+                - /url: /p180701/
+              - link "律师助理招聘" [ref=e436] [cursor=pointer]:
+                - /url: /p260204/
+              - link "Golang招聘" [ref=e437] [cursor=pointer]:
+                - /url: /p100116/
+              - link "鸿蒙开发工程师招聘" [ref=e438] [cursor=pointer]:
+                - /url: /p100213/
+              - link "视频剪辑招聘" [ref=e439] [cursor=pointer]:
+                - /url: /p170603/
+              - link "产品运营招聘" [ref=e440] [cursor=pointer]:
+                - /url: /p130102/
+              - link "市场推广/地推招聘" [ref=e441] [cursor=pointer]:
+                - /url: /p140104/
+              - link "汽车电子工程师招聘" [ref=e442] [cursor=pointer]:
+                - /url: /p230106/
+              - link "导医招聘" [ref=e443] [cursor=pointer]:
+                - /url: /p210503/
+              - link "经理助理招聘" [ref=e444] [cursor=pointer]:
+                - /url: /p150205/
+              - link "园长/副园长招聘" [ref=e445] [cursor=pointer]:
+                - /url: /p190205/
+              - link "超声科医生招聘" [ref=e446] [cursor=pointer]:
+                - /url: /p210114/
+              - link "iOS招聘" [ref=e447] [cursor=pointer]:
+                - /url: /p100203/
+              - link "内外饰设计工程师招聘" [ref=e448] [cursor=pointer]:
+                - /url: /p230110/
+              - link "花艺师招聘" [ref=e449] [cursor=pointer]:
+                - /url: /p290701/
+              - link "媒介专员招聘" [ref=e450] [cursor=pointer]:
+                - /url: /p140204/
+              - link "自然语言处理算法招聘" [ref=e451] [cursor=pointer]:
+                - /url: /p100117/
+      - generic [ref=e455]:
+        - generic [ref=e456]:
+          - paragraph [ref=e457]: 企业服务热线和算法/未成年人等举报渠道 400 065 5799
+          - paragraph [ref=e458]: 老年人直连热线400 661 6030
+          - paragraph [ref=e459]: 工作日 8:00 - 22:00
+          - paragraph [ref=e460]: 休息日 8:00 - 22:00
+          - paragraph [ref=e461]:
+            - link [ref=e462] [cursor=pointer]:
+              - /url: https://www.weibo.com/bosszhipin
+            - link [ref=e463] [cursor=pointer]:
+              - /url: javascript:;
+            - link [ref=e464] [cursor=pointer]:
+              - /url: https://app.zhipin.com
+            - link "boss直聘电脑端下载" [ref=e465] [cursor=pointer]:
+              - /url: https://www.zhipin.com/desktop/
+        - generic [ref=e466]:
+          - generic [ref=e467]:
+            - term [ref=e468]: 企业服务
+            - definition [ref=e469]:
+              - link "职位搜索" [ref=e470] [cursor=pointer]:
+                - /url: https://www.zhipin.com/job_detail/
+              - link "BOSS直聘APP" [ref=e471] [cursor=pointer]:
+                - /url: https://app.zhipin.com/
+              - link "投资者关系 Investor Relations" [ref=e472] [cursor=pointer]:
+                - /url: https://ir.zhipin.com/
+              - link "直品公益基金会" [ref=e473] [cursor=pointer]:
+                - /url: https://gongyi.zhipin.com/home
+          - generic [ref=e474]:
+            - term [ref=e475]: 使用与帮助
+            - definition [ref=e476]:
+              - link "协议与规则" [ref=e477] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement
+              - link "隐私政策" [ref=e478] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement?id=personalinfopro
+              - link "防骗指南" [ref=e479] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/cheat-guide.html
+              - link "使用帮助" [ref=e480] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/use-help.html
+          - generic [ref=e481]:
+            - term [ref=e482]: 联系BOSS直聘
+            - definition [ref=e483]:
+              - paragraph [ref=e484]: 北京华品博睿网络技术有限公司
+              - paragraph [ref=e485]: 公司地址 北京市朝阳区太阳宫中路16号院1号楼18层1801内09
+              - paragraph [ref=e486]:
+                - text: 违法和不良信息举报邮箱/未成年人举报渠道
+                - link "jubao@kanzhun.com" [ref=e487] [cursor=pointer]:
+                  - /url: mailto:jubao@kanzhun.com
+        - paragraph [ref=e489]:
+          - generic [ref=e490]: Copyright © 2026 BOSS直聘
+          - link "京ICP备14013441号-5" [ref=e492] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - generic [ref=e493]: 京ICP证150923号
+          - link "电子营业执照" [ref=e495] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/business-license.html
+          - link "京公网安备11010502032801" [ref=e497] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502032801
+          - link "朝阳网警" [ref=e499] [cursor=pointer]:
+            - /url: https://sdwj.zhipin.com/web/index.html
+          - link "人力资源服务许可证" [ref=e501] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/hr-service.html
+          - link "网上有害信息举报专区" [ref=e503] [cursor=pointer]:
+            - /url: https://www.12377.cn
+          - generic [ref=e504] [cursor=pointer]: 朝阳区人社局监督电话：(010)57596212，(010)65099938
+          - link "算法备案信息" [ref=e506] [cursor=pointer]:
+            - /url: https://about.zhipin.com/agreement?id=b9f73536711c4928bde84337cb53aa91
+  - iframe
+  - iframe
+```
+
+==================================================
+[2026-01-19 17:34:42] NODE: analyze_node | LLM_RESPONSE:
+根据提供的职位描述样本，我将从中提取出现的技术栈、工具和技能，并计算每个技能的权重。以下是提取的技能及其重要性：
+
+```json
+{
+  "skills": [
+    {
+      "name": "Java",
+      "importance": 10
+    },
+    {
+      "name": "Python",
+      "importance": 9
+    },
+    {
+      "name": "深度学习",
+      "importance": 8
+    },
+    {
+      "name": "AI",
+      "importance": 8
+    },
+    {
+      "name": "人工智能",
+      "importance": 7
+    },
+    {
+      "name": "架构设计经验",
+      "importance": 7
+    },
+    {
+      "name": "Paddle",
+      "importance": 6
+    },
+    {
+      "name": "Pytorch",
+      "importance": 6
+    },
+    {
+      "name": "Tensorflow",
+      "importance": 6
+    },
+    {
+      "name": "Mxnet",
+      "importance": 5
+    },
+    {
+      "name": "Caffe",
+      "importance": 5
+    },
+    {
+      "name": "大模型训练",
+      "importance": 5
+    },
+    {
+      "name": "LLMs 算法",
+      "importance": 4
+    },
+    {
+      "name": "prompt 工程",
+      "importance": 4
+    },
+    {
+      "name": "RAG 策略",
+      "importance": 4
+    },
+    {
+      "name": "智能 Agent 开发",
+      "importance": 4
+    },
+    {
+      "name": "AIGC",
+      "importance": 3
+    },
+    {
+      "name": "生成式大模型",
+      "importance": 3
+    },
+    {
+      "name": "ToB 领域项目经验",
+      "importance": 3
+    },
+    {
+      "name": "金融行业经验",
+      "importance": 2
+    },
+    {
+      "name": "基金行业经验",
+      "importance": 2
+    },
+    {
+      "name": "理财行业经验",
+      "importance": 2
+    }
+  ]
+}
+```
+
+这些技能的权重是根据它们在职位描述中出现的频率和位置计算的。Java和Python是最常提到的编程语言，因此它们的重要性最高。深度学习和AI相关的技能也被频繁提及，显示出在这些职位中它们的重要性。
+==================================================
+[2026-01-19 17:36:19] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+### Page state
+- Page URL: https://www.zhipin.com/web/geek/jobs?query=agent%E5%BC%80%E5%8F%91%E5%B8%88&city=100010000
+- Page Title: 求职|找工作|招聘信息-BOSS直聘
+- Page Snapshot:
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "BOSS直聘" [ref=e6] [cursor=pointer]:
+          - /url: https://www.zhipin.com/
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: https://www.zhipin.com/foshan/
+          - listitem [ref=e11]:
+            - link "职位" [ref=e12] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/geek/jobs
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "公司" [ref=e15] [cursor=pointer]:
+                - /url: https://www.zhipin.com/gongsi/
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link "校园" [ref=e18] [cursor=pointer]:
+                - /url: https://www.zhipin.com/school/
+            - listitem [ref=e20]:
+              - link "海归" [ref=e21] [cursor=pointer]:
+                - /url: https://www.zhipin.com/returnee_jobs/
+          - listitem [ref=e22]:
+            - link "APP" [ref=e23] [cursor=pointer]:
+              - /url: https://app.zhipin.com/
+          - listitem [ref=e24]:
+            - link "有了" [ref=e25] [cursor=pointer]:
+              - /url: https://youle.zhipin.com/recommend/selected/
+          - listitem [ref=e26]:
+            - link "海外" [ref=e27] [cursor=pointer]:
+              - /url: https://www.zhipin.com/overseas/
+          - listitem [ref=e28]:
+            - link "无障碍专区" [ref=e29] [cursor=pointer]:
+              - /url: https://www.zhipin.com/accessible_job/
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - link "我要招聘" [ref=e33] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=1
+            - link "我要找工作" [ref=e34] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=0
+          - link "登录/注册" [ref=e35] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/user/
+      - text: 
+    - generic [ref=e36]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - link "推荐" [ref=e40] [cursor=pointer]:
+            - /url: javascript:;
+          - link "添加求职期望" [ref=e42] [cursor=pointer]:
+            - /url: javascript:;
+            - text: 添加求职期望
+        - generic [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e48]:
+            - textbox "搜索职位、公司" [ref=e50]: agent开发师
+            - link "地图" [ref=e51] [cursor=pointer]:
+              - /url: javascript:;
+            - link "搜索" [ref=e52] [cursor=pointer]:
+              - /url: javascript:;
+      - generic [ref=e54]:
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: 
+          - generic [ref=e57]: 全国
+        - generic [ref=e60] [cursor=pointer]: 职位类型
+        - generic [ref=e61]:
+          - generic [ref=e63] [cursor=pointer]: 求职类型
+          - text:   
+        - generic [ref=e64]:
+          - generic [ref=e66] [cursor=pointer]: 薪资待遇
+          - text:       
+        - generic [ref=e67]:
+          - generic [ref=e69] [cursor=pointer]: 工作经验
+          - text:         
+        - generic [ref=e70]:
+          - generic [ref=e72] [cursor=pointer]: 学历要求
+          - text:        
+        - generic [ref=e73]:
+          - generic [ref=e75] [cursor=pointer]: 公司行业
+          - text:                                                                                                                                                 
+        - generic [ref=e76]:
+          - generic [ref=e78] [cursor=pointer]: 公司规模
+          - text:       
+        - generic [ref=e79]:
+          - generic [ref=e81] [cursor=pointer]: 融资阶段
+          - text:         
+        - link "清空" [ref=e82] [cursor=pointer]:
+          - /url: javascript:;
+      - list [ref=e87]:
+        - listitem [ref=e88]
+        - listitem [ref=e90]
+        - listitem [ref=e92]
+        - listitem [ref=e94]
+        - listitem [ref=e96]
+        - listitem [ref=e98]
+        - listitem [ref=e100]
+        - listitem [ref=e102]
+        - listitem [ref=e104]
+        - listitem [ref=e106]
+        - listitem [ref=e108]
+        - listitem [ref=e110]
+        - listitem [ref=e112]
+        - listitem [ref=e114]
+        - listitem [ref=e116]
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - paragraph [ref=e125]: 企业服务热线和算法/未成年人等举报渠道 400 065 5799
+          - paragraph [ref=e126]: 老年人直连热线400 661 6030
+          - paragraph [ref=e127]: 工作日 8:00 - 22:00
+          - paragraph [ref=e128]: 休息日 8:00 - 22:00
+          - paragraph [ref=e129]:
+            - link [ref=e130] [cursor=pointer]:
+              - /url: https://www.weibo.com/bosszhipin
+            - link [ref=e131] [cursor=pointer]:
+              - /url: javascript:;
+            - link [ref=e132] [cursor=pointer]:
+              - /url: https://app.zhipin.com
+            - link "boss直聘电脑端下载" [ref=e133] [cursor=pointer]:
+              - /url: https://www.zhipin.com/desktop/
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - term [ref=e136]: 企业服务
+            - definition [ref=e137]:
+              - link "职位搜索" [ref=e138] [cursor=pointer]:
+                - /url: https://www.zhipin.com/job_detail/
+              - link "BOSS直聘APP" [ref=e139] [cursor=pointer]:
+                - /url: https://app.zhipin.com/
+              - link "投资者关系 Investor Relations" [ref=e140] [cursor=pointer]:
+                - /url: https://ir.zhipin.com/
+              - link "直品公益基金会" [ref=e141] [cursor=pointer]:
+                - /url: https://gongyi.zhipin.com/home
+          - generic [ref=e142]:
+            - term [ref=e143]: 使用与帮助
+            - definition [ref=e144]:
+              - link "协议与规则" [ref=e145] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement
+              - link "隐私政策" [ref=e146] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement?id=personalinfopro
+              - link "防骗指南" [ref=e147] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/cheat-guide.html
+              - link "使用帮助" [ref=e148] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/use-help.html
+          - generic [ref=e149]:
+            - term [ref=e150]: 联系BOSS直聘
+            - definition [ref=e151]:
+              - paragraph [ref=e152]: 北京华品博睿网络技术有限公司
+              - paragraph [ref=e153]: 公司地址 北京市朝阳区太阳宫中路16号院1号楼18层1801内09
+              - paragraph [ref=e154]:
+                - text: 违法和不良信息举报邮箱/未成年人举报渠道
+                - link "jubao@kanzhun.com" [ref=e155] [cursor=pointer]:
+                  - /url: mailto:jubao@kanzhun.com
+        - paragraph [ref=e157]:
+          - generic [ref=e158]: Copyright © 2026 BOSS直聘
+          - link "京ICP备14013441号-5" [ref=e160] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - generic [ref=e161]: 京ICP证150923号
+          - link "电子营业执照" [ref=e163] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/business-license.html
+          - link "京公网安备11010502032801" [ref=e165] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502032801
+          - link "朝阳网警" [ref=e167] [cursor=pointer]:
+            - /url: https://sdwj.zhipin.com/web/index.html
+          - link "人力资源服务许可证" [ref=e169] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/hr-service.html
+          - link "网上有害信息举报专区" [ref=e171] [cursor=pointer]:
+            - /url: https://www.12377.cn
+          - generic [ref=e172] [cursor=pointer]: 朝阳区人社局监督电话：(010)57596212，(010)65099938
+          - link "算法备案信息" [ref=e174] [cursor=pointer]:
+            - /url: https://about.zhipin.com/agreement?id=b9f73536711c4928bde84337cb53aa91
+  - iframe
+  - iframe
+```
+
+==================================================
+[2026-01-19 17:36:21] NODE: analyze_node | LLM_RESPONSE:
+根据提供的 JD 样本数据，无法提取任何关于“agent开发师”的职位描述信息，因此无法统计技术栈、工具和技能。请提供具体的职位描述文本，以便进行分析和统计。
+==================================================
+[2026-01-19 17:39:17] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+### Page state
+- Page URL: about:blank
+- Page Title: 
+- Page Snapshot:
+```yaml
+
+```
+
+==================================================
+[2026-01-19 17:39:19] NODE: analyze_node | LLM_RESPONSE:
+很抱歉，您没有提供任何具体的职位描述样本数据，因此我无法执行您所要求的任务。请提供具体的职位描述文本，以便我能够帮助您进行技术栈、工具和技能的统计和分析。
+==================================================
+[2026-01-19 17:41:37] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+### Page state
+- Page URL: https://www.zhipin.com/web/geek/jobs?query=agent%E5%BC%80%E5%8F%91%E5%B8%88&city=100010000
+- Page Title: 「全国招聘」-2026年全国人才招聘信息 - BOSS直聘
+- Page Snapshot:
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "BOSS直聘" [ref=e6] [cursor=pointer]:
+          - /url: https://www.zhipin.com/
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: https://www.zhipin.com/foshan/
+          - listitem [ref=e11]:
+            - link "职位" [ref=e12] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/geek/jobs
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - link "公司" [ref=e15] [cursor=pointer]:
+                - /url: https://www.zhipin.com/gongsi/
+          - list [ref=e16]:
+            - listitem [ref=e17]:
+              - link "校园" [ref=e18] [cursor=pointer]:
+                - /url: https://www.zhipin.com/school/
+            - listitem [ref=e20]:
+              - link "海归" [ref=e21] [cursor=pointer]:
+                - /url: https://www.zhipin.com/returnee_jobs/
+          - listitem [ref=e22]:
+            - link "APP" [ref=e23] [cursor=pointer]:
+              - /url: https://app.zhipin.com/
+          - listitem [ref=e24]:
+            - link "有了" [ref=e25] [cursor=pointer]:
+              - /url: https://youle.zhipin.com/recommend/selected/
+          - listitem [ref=e26]:
+            - link "海外" [ref=e27] [cursor=pointer]:
+              - /url: https://www.zhipin.com/overseas/
+          - listitem [ref=e28]:
+            - link "无障碍专区" [ref=e29] [cursor=pointer]:
+              - /url: https://www.zhipin.com/accessible_job/
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - link "我要招聘" [ref=e33] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=1
+            - link "我要找工作" [ref=e34] [cursor=pointer]:
+              - /url: https://www.zhipin.com/web/user/?intent=0
+          - link "登录/注册" [ref=e35] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/user/
+      - text: 
+    - generic [ref=e36]:
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - link "推荐" [ref=e40] [cursor=pointer]:
+            - /url: javascript:;
+          - link "添加求职期望" [ref=e42] [cursor=pointer]:
+            - /url: javascript:;
+            - text: 添加求职期望
+        - generic [ref=e45]:
+          - img [ref=e46]
+          - generic [ref=e48]:
+            - textbox "搜索职位、公司" [ref=e50]: agent开发师
+            - link "地图" [ref=e51] [cursor=pointer]:
+              - /url: javascript:;
+            - link "搜索" [ref=e52] [cursor=pointer]:
+              - /url: javascript:;
+      - generic [ref=e54]:
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: 
+          - generic [ref=e57]: 全国
+        - generic [ref=e60] [cursor=pointer]: 职位类型
+        - generic [ref=e61]:
+          - generic [ref=e63] [cursor=pointer]: 求职类型
+          - text:   
+        - generic [ref=e64]:
+          - generic [ref=e66] [cursor=pointer]: 薪资待遇
+          - text:       
+        - generic [ref=e67]:
+          - generic [ref=e69] [cursor=pointer]: 工作经验
+          - text:         
+        - generic [ref=e70]:
+          - generic [ref=e72] [cursor=pointer]: 学历要求
+          - text:        
+        - generic [ref=e73]:
+          - generic [ref=e75] [cursor=pointer]: 公司行业
+          - text:                                                                                                                                                 
+        - generic [ref=e76]:
+          - generic [ref=e78] [cursor=pointer]: 公司规模
+          - text:       
+        - generic [ref=e79]:
+          - generic [ref=e81] [cursor=pointer]: 融资阶段
+          - text:         
+        - link "清空" [ref=e82] [cursor=pointer]:
+          - /url: javascript:;
+      - generic [ref=e85]:
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - img [ref=e179]
+            - generic [ref=e180]:
+              - heading "微信扫码实时获知新职位" [level=3] [ref=e181]
+              - paragraph [ref=e182]:
+                - text: 订阅【
+                - emphasis [ref=e183]: agent开发师
+                - text: 】求职快人一步
+            - link [ref=e184] [cursor=pointer]:
+              - /url: javascript:;
+            - generic [ref=e187]:
+              - paragraph [ref=e188]: 职位更新提醒
+              - paragraph [ref=e189]: 新岗位已上线，找工作、快人一步
+              - generic [ref=e190]:
+                - generic [ref=e191]: 职位名称：agent开发师
+                - generic [ref=e192]: 所在行业：点击查看
+                - generic [ref=e193]: 发布时间：2026年01月19日
+                - generic [ref=e194]: 备注：全国
+          - list [ref=e195]:
+            - listitem [ref=e198] [cursor=pointer]:
+              - generic [ref=e199]:
+                - generic [ref=e200]:
+                  - link "AI Agent JAVA开发技术架构师" [ref=e201]:
+                    - /url: /job_detail/25bb28fbf2ad3bf103V_09q6EVVW.html
+                  - generic [ref=e202]: -K·薪
+                - list [ref=e203]:
+                  - listitem [ref=e204]: 3-5年
+                  - listitem [ref=e205]: 本科
+              - generic [ref=e206]:
+                - link "蚂蚁集团" [ref=e207]:
+                  - /url: /gongsi/4685d74590e9bc881nV43N-4EVo~.html?from=top-card
+                  - img [ref=e209]
+                  - generic [ref=e210]: 蚂蚁集团
+                - generic [ref=e211]: 北京·海淀区·魏公村
+            - listitem [ref=e214] [cursor=pointer]:
+              - generic [ref=e215]:
+                - generic [ref=e216]:
+                  - link "后端开发工程师（AI Agent研发方向）" [ref=e217]:
+                    - /url: /job_detail/b611ce793c4c44e103N82di4FVpQ.html
+                  - generic [ref=e218]: -K
+                - list [ref=e219]:
+                  - listitem [ref=e220]: 5-10年
+                  - listitem [ref=e221]: 本科
+              - generic [ref=e222]:
+                - link "鲸海拾贝" [ref=e223]:
+                  - /url: /gongsi/94a8466957054b9d1HBy3Nu1FVQ~.html?from=top-card
+                  - img [ref=e225]
+                  - generic [ref=e226]: 鲸海拾贝
+                - generic [ref=e227]: 厦门·湖里区·禾山
+            - listitem [ref=e230] [cursor=pointer]:
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - link "AI agent 开发" [ref=e233]:
+                    - /url: /job_detail/7e573a3f72f5e25c03J739u1ElRT.html
+                  - generic [ref=e234]: -K
+                - list [ref=e235]:
+                  - listitem [ref=e236]: 经验不限
+                  - listitem [ref=e237]: 学历不限
+              - generic [ref=e238]:
+                - link "高帆破浪" [ref=e239]:
+                  - /url: /gongsi/618b61dfe92f798d1XV829y8FVc~.html?from=top-card
+                  - img [ref=e241]
+                  - generic [ref=e243]: 高帆破浪
+                - generic [ref=e244]: 杭州·余杭区·仓前
+            - listitem [ref=e247] [cursor=pointer]:
+              - generic [ref=e248]:
+                - generic [ref=e249]:
+                  - link "Agent 服务端开发实习生（AI Agent ）" [ref=e250]:
+                    - /url: /job_detail/0404181b8693ac2303B73tm4F1ZX.html
+                  - generic [ref=e251]: -元/天
+                - list [ref=e252]:
+                  - listitem [ref=e253]: 4天/周
+                  - listitem [ref=e254]: 3个月
+                  - listitem [ref=e255]: 本科
+              - generic [ref=e256]:
+                - link "MiniMax" [ref=e257]:
+                  - /url: /gongsi/2c7c394fdf91db2d1XR42dy0EFo~.html?from=top-card
+                  - img [ref=e259]
+                  - generic [ref=e261]: MiniMax
+                - generic [ref=e262]: 上海·徐汇区·漕河泾
+            - listitem [ref=e265] [cursor=pointer]:
+              - generic [ref=e266]:
+                - generic [ref=e267]:
+                  - link "AI Agent 开发工程师（数据湖+AI Agent ）" [ref=e268]:
+                    - /url: /job_detail/3296b4b054e4c7660nV62dW6FlpT.html
+                  - generic [ref=e269]: -K
+                - list [ref=e270]:
+                  - listitem [ref=e271]: 1-3年
+                  - listitem [ref=e272]: 硕士
+              - generic [ref=e273]:
+                - link "京东集团" [ref=e274]:
+                  - /url: /gongsi/33e052361693f8371nF-3d25.html?from=top-card
+                  - img [ref=e276]
+                  - generic [ref=e278]: 京东集团
+                - generic [ref=e279]: 北京·通州区·马驹桥
+            - listitem [ref=e282] [cursor=pointer]:
+              - generic [ref=e283]:
+                - generic [ref=e284]:
+                  - link "远程办公- 前端开发（Next.js+AI Agent ）" [ref=e285]:
+                    - /url: /job_detail/3d48dcaee7b4da68031739y6EFRX.html
+                  - generic [ref=e286]: -K
+                - list [ref=e287]:
+                  - listitem [ref=e288]: 3-5年
+                  - listitem [ref=e289]: 本科
+              - generic [ref=e290]:
+                - link "南京白利度科技" [ref=e291]:
+                  - /url: /gongsi/49883974d93e0f881XZ80961E1o~.html?from=top-card
+                  - img [ref=e293]
+                  - generic [ref=e294]: 南京白利度科技
+                - generic [ref=e295]: 上海·浦东新区·陆家嘴
+            - listitem [ref=e298] [cursor=pointer]:
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - link "Agent 开发工程师" [ref=e301]:
+                    - /url: /job_detail/182c8f299488d49603F62t6-FFtZ.html
+                  - generic [ref=e302]: -K·薪
+                - list [ref=e303]:
+                  - listitem [ref=e304]: 3-5年
+                  - listitem [ref=e305]: 本科
+              - generic [ref=e306]:
+                - link "杭州斑头雁智能科技" [ref=e307]:
+                  - /url: /gongsi/33b3048653d498991n1-0t69EVc~.html?from=top-card
+                  - img [ref=e309]
+                  - generic [ref=e311]: 杭州斑头雁智能科技
+                - generic [ref=e312]: 杭州·余杭区·仓前
+            - listitem [ref=e315] [cursor=pointer]:
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - link "Agent 框架开发工程师" [ref=e318]:
+                    - /url: /job_detail/3958f51a25c693d41Hd_3dS5F1pS.html
+                  - generic [ref=e319]: -K
+                - list [ref=e320]:
+                  - listitem [ref=e321]: 10年以上
+                  - listitem [ref=e322]: 本科
+              - generic [ref=e323]:
+                - link "北京众互意联技术" [ref=e324]:
+                  - /url: /gongsi/01fecfbf99c1da051HZ83Ny7EFY~.html?from=top-card
+                  - img [ref=e326]
+                  - generic [ref=e327]: 北京众互意联技术
+                - generic [ref=e328]: 北京·海淀区·苏州桥
+            - listitem [ref=e331] [cursor=pointer]:
+              - generic [ref=e332]:
+                - generic [ref=e333]:
+                  - link "Agent 开发工程师" [ref=e334]:
+                    - /url: /job_detail/9ae6a528c790e0a1031-2dy0FFVU.html
+                  - generic [ref=e335]: -K
+                - list [ref=e336]:
+                  - listitem [ref=e337]: 1-3年
+                  - listitem [ref=e338]: 本科
+              - generic [ref=e339]:
+                - link "陕西天枢宇辉信息科技" [ref=e340]:
+                  - /url: /gongsi/0d617c1f1e2534a803B_09q7GFA~.html?from=top-card
+                  - img [ref=e342]
+                  - generic [ref=e343]: 陕西天枢宇辉信息科技
+                - generic [ref=e344]: 西安·未央区·文景路
+            - listitem [ref=e347] [cursor=pointer]:
+              - generic [ref=e348]:
+                - generic [ref=e349]:
+                  - link "Agent 开发工程师/高级工程师" [ref=e350]:
+                    - /url: /job_detail/911369fd6bca09260nR93di_EFNS.html
+                  - generic [ref=e351]: -K·薪
+                - list [ref=e352]:
+                  - listitem [ref=e353]: 经验不限
+                  - listitem [ref=e354]: 硕士
+              - generic [ref=e355]:
+                - link "SenseTime" [ref=e356]:
+                  - /url: /gongsi/479e410ee2aff0d21nx8294~.html?from=top-card
+                  - img [ref=e358]
+                  - generic [ref=e359]: SenseTime
+                - generic [ref=e360]: 上海·徐汇区·漕河泾
+            - listitem [ref=e363] [cursor=pointer]:
+              - generic [ref=e364]:
+                - generic [ref=e365]:
+                  - link "Agent 前端开发工程师" [ref=e366]:
+                    - /url: /job_detail/4691fd51189a25fd03Fy2tS5EltR.html
+                  - generic [ref=e367]: -K·薪
+                - list [ref=e368]:
+                  - listitem [ref=e369]: 1年以内
+                  - listitem [ref=e370]: 本科
+              - generic [ref=e371]:
+                - link "LiblibAl" [ref=e372]:
+                  - /url: /gongsi/02b87e24475aee831XN_39y4FlQ~.html?from=top-card
+                  - img [ref=e374]
+                  - generic [ref=e375]: LiblibAl
+                - generic [ref=e376]: 上海·徐汇区·漕河泾
+            - listitem [ref=e379] [cursor=pointer]:
+              - generic [ref=e380]:
+                - generic [ref=e381]:
+                  - link "agent 应用开发专家" [ref=e382]:
+                    - /url: /job_detail/016f09debca5d0c603N8392-FVFQ.html
+                  - generic [ref=e383]: -K·薪
+                - list [ref=e384]:
+                  - listitem [ref=e385]: 5-10年
+                  - listitem [ref=e386]: 本科
+              - generic [ref=e387]:
+                - link "Keep" [ref=e388]:
+                  - /url: /gongsi/6cd250243c0c51681nRz3dw~.html?from=top-card
+                  - img [ref=e390]
+                  - generic [ref=e392]: Keep
+                - generic [ref=e393]: 北京·朝阳区·望京
+            - listitem [ref=e396] [cursor=pointer]:
+              - generic [ref=e397]:
+                - generic [ref=e398]:
+                  - link "AI agent 后台开发-GO" [ref=e399]:
+                    - /url: /job_detail/af9af7f91a5ce7bd03J93tW-EVpW.html
+                  - generic [ref=e400]: -K·薪
+                - list [ref=e401]:
+                  - listitem [ref=e402]: 1-3年
+                  - listitem [ref=e403]: 本科
+              - generic [ref=e404]:
+                - link "腾讯" [ref=e405]:
+                  - /url: /gongsi/64bfe11d3d8b5b6e1XV629u4F1A~.html?from=top-card
+                  - img [ref=e407]
+                  - generic [ref=e409]: 腾讯
+                - generic [ref=e410]: 深圳·南山区·科技园
+            - listitem [ref=e413] [cursor=pointer]:
+              - generic [ref=e414]:
+                - generic [ref=e415]:
+                  - link "Agent Java开发工程师" [ref=e416]:
+                    - /url: /job_detail/851df8082c119cba03x80tu0FVpZ.html
+                  - generic [ref=e417]: -K·薪
+                - list [ref=e418]:
+                  - listitem [ref=e419]: 3-5年
+                  - listitem [ref=e420]: 本科
+              - generic [ref=e421]:
+                - link "京东世纪贸易有限公司" [ref=e422]:
+                  - /url: /gongsi/af6c91fc7c3e444d0XNz2ty7.html?from=top-card
+                  - img [ref=e424]
+                  - generic [ref=e426]: 京东世纪贸易有限公司
+                - generic [ref=e427]: 北京
+            - listitem [ref=e430] [cursor=pointer]:
+              - generic [ref=e431]:
+                - generic [ref=e432]:
+                  - link "Agent 开发工程师" [ref=e433]:
+                    - /url: /job_detail/6e948f028aaec09b03x73t21EVFU.html
+                  - generic [ref=e434]: -K
+                - list [ref=e435]:
+                  - listitem [ref=e436]: 1-3年
+                  - listitem [ref=e437]: 本科
+              - generic [ref=e438]:
+                - link "月边星网络" [ref=e439]:
+                  - /url: /gongsi/e59fcfcd7272c9ff1XR_3NW5EFc~.html?from=top-card
+                  - img [ref=e441]
+                  - generic [ref=e443]: 月边星网络
+                - generic [ref=e444]: 北京·昌平区·天通苑
+          - generic [ref=e445]:
+            - generic [ref=e446]:
+              - text: 登录账号，查看更多好职位
+              - link "立即登录" [ref=e447] [cursor=pointer]:
+                - /url: javascript:;
+            - img [ref=e448]
+        - generic [ref=e449]:
+          - generic [ref=e451]:
+            - generic [ref=e452]: 想要什么工作
+            - generic [ref=e453]: 添加后将推荐出准确职位
+            - generic [ref=e454] [cursor=pointer]: 添加求职意向
+          - generic [ref=e455]:
+            - generic [ref=e456]:
+              - generic [ref=e457]:
+                - generic [ref=e458]:
+                  - generic [ref=e459]: AI Agent JAVA开发技术架构师
+                  - generic [ref=e460]: -K·薪
+                - list [ref=e461]:
+                  - listitem [ref=e462]:
+                    - link "北京" [ref=e463] [cursor=pointer]:
+                      - /url: /c101010100/
+                  - listitem [ref=e464]:
+                    - generic [ref=e465]: 3-5年
+                  - listitem [ref=e466]:
+                    - generic [ref=e467]: 本科
+              - generic [ref=e468]:
+                - link "收藏" [ref=e469] [cursor=pointer]:
+                  - /url: javascript:;
+                - link "立即沟通" [ref=e470] [cursor=pointer]:
+                  - /url: javascript:;
+            - generic [ref=e471]:
+              - generic [ref=e472]:
+                - link "举报" [ref=e473] [cursor=pointer]:
+                  - /url: javascript:;
+                - link "微信扫码分享" [ref=e475] [cursor=pointer]:
+                  - /url: javascript:;
+              - heading "职位描述" [level=3] [ref=e476]
+              - list [ref=e477]:
+                - listitem [ref=e478]: 智能体
+                - listitem [ref=e479]: Java
+                - listitem [ref=e480]: Agent
+                - listitem [ref=e481]: 深度学习
+                - listitem [ref=e482]: AI
+                - listitem [ref=e483]: 人工智能
+                - listitem [ref=e484]: 架构设计经验
+                - listitem [ref=e485]: Python
+              - paragraph [ref=e486]: 岗位 职责： 1、根据客户业务需求 场景，参 与落地AI PaaS 与场景agent，包括但不限 于Agent引擎开发、知识库对接、检索增强、Prompt、Workflow、记忆模块的设计和开发 2、跟踪最新的LLM Agent技术发展动态，探索和跟进前沿技术，根据AI业务应用场景需求设计方案，推动方案落地。 3、持续探索在金融场景下，利用AI能力与研发、算法、产品团队一起提升产品服务体验与工程效率，满足不同客户需求。 4、跟踪最新的AI技术和大模型发展趋势，不断探索并引入新技术以提升产品服务竞争力。 5、基于蚂蚁数科AI相关产品，结合行业情况、市场需求，及时把握商业化落地的机会，引导客户，拉通内部资源引领技术、业务发展。 任职要求： 1、本科及以上学历，计算机、人工智能、软件工程、数学等相关专业，3年以上工作经验。 2、精通 Python、Java 等一种或多种主流开发语言，熟练掌握至少一种常用深度学习框架，像 Paddle、Pytorch、Tensorflow、Mxnet、Caffe 等。熟悉大模型训练、对大规模预训练模型和下游应用，有深入实践者优先。有了解 LLMs 算法、prompt 工程、RAG 策略、大模型微调或智能 Agent 开发经验。 3、对 AIGC、生成式大模型等新技术有深刻理解，熟悉大模型训练的流程与过程工具，可以基于工具链、应用平台实现大模型的训练（SFT、post pretrain）、agent 搭建，有实操经验。 4、ToB 领域有落地项目经验优先，具备良好的沟通能力、团队合作精神、独立思考能力、敬业精神、抗压能力，参与需求调研，业务分析，方案拆解和文档能力优秀，具备方案演讲能力，能够与客户各层级对话。 5、有金融、基金，理财行业经验者优先。
+              - generic [ref=e487]:
+                - img [ref=e489]
+                - generic [ref=e490]:
+                  - heading "王先生 今日活跃" [level=2] [ref=e491]:
+                    - text: 王先生
+                    - generic [ref=e493]: 今日活跃
+                  - generic [ref=e494]: 蚂蚁集团 · 团队Leader
+                - generic [ref=e495] [cursor=pointer]:
+                  - text: 去App
+                  - text: 与BOSS随时沟通
+                  - generic [ref=e496]:
+                    - img [ref=e498]
+                    - generic [ref=e499]:
+                      - text: 前往App
+                      - text: 与BOSS随时沟通
+              - generic [ref=e500]:
+                - text: 工作地址
+                - paragraph [ref=e501]: 北京海淀区蚂蚁T空间东塔
+                - generic [ref=e502] [cursor=pointer]:
+                  - img "北京海淀区蚂蚁T空间东塔" [ref=e503]
+                  - paragraph [ref=e504]: 点击查看地图
+              - link "查看更多信息" [ref=e505] [cursor=pointer]:
+                - /url: /job_detail/25bb28fbf2ad3bf103V_09q6EVVW.html?securityId=4xfxc4DJrdwVk-o1PSaL_z73y47lvvP2iAh_CpBxnNF3dtb7xsG051U0yWlkw4cdmlu1Z8juznhVloOw3CFZqcnuif8Z7CJisYLckjXrJ8qr41ne8mlhoBLhr18OEALG
+          - generic [ref=e506]:
+            - generic [ref=e507]: 求职工具
+            - generic [ref=e508]:
+              - link [ref=e510] [cursor=pointer]:
+                - /url: https://cv.zhipin.com/job/
+              - link [ref=e512] [cursor=pointer]:
+                - /url: /salaryxc/
+                - img [ref=e513]
+          - generic [ref=e514]:
+            - list [ref=e515]:
+              - listitem [ref=e516] [cursor=pointer]: 热门职位
+              - listitem [ref=e517] [cursor=pointer]: 热门城市
+              - listitem [ref=e518] [cursor=pointer]: 热门企业
+              - listitem [ref=e519] [cursor=pointer]: 附近城市
+            - generic [ref=e520]:
+              - link "化工项目经理招聘" [ref=e521] [cursor=pointer]:
+                - /url: /p300407/
+              - link "环保工程师招聘" [ref=e522] [cursor=pointer]:
+                - /url: /p300901/
+              - link "发型师招聘" [ref=e523] [cursor=pointer]:
+                - /url: /p210607/
+              - link "药品注册招聘" [ref=e524] [cursor=pointer]:
+                - /url: /p210116/
+              - link "买手招聘" [ref=e525] [cursor=pointer]:
+                - /url: /p250104/
+              - link "化妆品导购招聘" [ref=e526] [cursor=pointer]:
+                - /url: /p210406/
+              - link "经纪人/星探招聘" [ref=e527] [cursor=pointer]:
+                - /url: /p170605/
+              - link "电声工程师招聘" [ref=e528] [cursor=pointer]:
+                - /url: /p100820/
+              - link "资料员招聘" [ref=e529] [cursor=pointer]:
+                - /url: /p220211/
+              - link "教师招聘" [ref=e530] [cursor=pointer]:
+                - /url: /p190301/
+              - link ".NET招聘" [ref=e531] [cursor=pointer]:
+                - /url: /p100107/
+              - link "医疗器械生产/质量管理招聘" [ref=e532] [cursor=pointer]:
+                - /url: /p210122/
+              - link "展览/展示设计招聘" [ref=e533] [cursor=pointer]:
+                - /url: /p120611/
+              - link "投资助理招聘" [ref=e534] [cursor=pointer]:
+                - /url: /p180118/
+              - link "Cocos招聘" [ref=e535] [cursor=pointer]:
+                - /url: /p100210/
+              - link "医务管理招聘" [ref=e536] [cursor=pointer]:
+                - /url: /p210317/
+              - link "其他后端开发招聘" [ref=e537] [cursor=pointer]:
+                - /url: /p100199/
+              - link "客房经理招聘" [ref=e538] [cursor=pointer]:
+                - /url: /p290116/
+              - link "自动化测试招聘" [ref=e539] [cursor=pointer]:
+                - /url: /p100302/
+              - link "保育员招聘" [ref=e540] [cursor=pointer]:
+                - /url: /p190326/
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - paragraph [ref=e125]: 企业服务热线和算法/未成年人等举报渠道 400 065 5799
+          - paragraph [ref=e126]: 老年人直连热线400 661 6030
+          - paragraph [ref=e127]: 工作日 8:00 - 22:00
+          - paragraph [ref=e128]: 休息日 8:00 - 22:00
+          - paragraph [ref=e129]:
+            - link [ref=e130] [cursor=pointer]:
+              - /url: https://www.weibo.com/bosszhipin
+            - link [ref=e131] [cursor=pointer]:
+              - /url: javascript:;
+            - link [ref=e132] [cursor=pointer]:
+              - /url: https://app.zhipin.com
+            - link "boss直聘电脑端下载" [ref=e133] [cursor=pointer]:
+              - /url: https://www.zhipin.com/desktop/
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - term [ref=e136]: 企业服务
+            - definition [ref=e137]:
+              - link "职位搜索" [ref=e138] [cursor=pointer]:
+                - /url: https://www.zhipin.com/job_detail/
+              - link "BOSS直聘APP" [ref=e139] [cursor=pointer]:
+                - /url: https://app.zhipin.com/
+              - link "投资者关系 Investor Relations" [ref=e140] [cursor=pointer]:
+                - /url: https://ir.zhipin.com/
+              - link "直品公益基金会" [ref=e141] [cursor=pointer]:
+                - /url: https://gongyi.zhipin.com/home
+          - generic [ref=e142]:
+            - term [ref=e143]: 使用与帮助
+            - definition [ref=e144]:
+              - link "协议与规则" [ref=e145] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement
+              - link "隐私政策" [ref=e146] [cursor=pointer]:
+                - /url: https://about.zhipin.com/agreement?id=personalinfopro
+              - link "防骗指南" [ref=e147] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/cheat-guide.html
+              - link "使用帮助" [ref=e148] [cursor=pointer]:
+                - /url: https://www.zhipin.com/web/common/protocol/use-help.html
+          - generic [ref=e149]:
+            - term [ref=e150]: 联系BOSS直聘
+            - definition [ref=e151]:
+              - paragraph [ref=e152]: 北京华品博睿网络技术有限公司
+              - paragraph [ref=e153]: 公司地址 北京市朝阳区太阳宫中路16号院1号楼18层1801内09
+              - paragraph [ref=e154]:
+                - text: 违法和不良信息举报邮箱/未成年人举报渠道
+                - link "jubao@kanzhun.com" [ref=e155] [cursor=pointer]:
+                  - /url: mailto:jubao@kanzhun.com
+        - paragraph [ref=e157]:
+          - generic [ref=e158]: Copyright © 2026 BOSS直聘
+          - link "京ICP备14013441号-5" [ref=e160] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/
+          - generic [ref=e161]: 京ICP证150923号
+          - link "电子营业执照" [ref=e163] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/business-license.html
+          - link "京公网安备11010502032801" [ref=e165] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502032801
+          - link "朝阳网警" [ref=e167] [cursor=pointer]:
+            - /url: https://sdwj.zhipin.com/web/index.html
+          - link "人力资源服务许可证" [ref=e169] [cursor=pointer]:
+            - /url: https://www.zhipin.com/web/common/protocol/hr-service.html
+          - link "网上有害信息举报专区" [ref=e171] [cursor=pointer]:
+            - /url: https://www.12377.cn
+          - generic [ref=e172] [cursor=pointer]: 朝阳区人社局监督电话：(010)57596212，(010)65099938
+          - link "算法备案信息" [ref=e174] [cursor=pointer]:
+            - /url: https://about.zhipin.com/agreement?id=b9f73536711c4928bde84337cb53aa91
+  - iframe
+  - iframe
+```
+
+==================================================
+[2026-01-19 17:41:43] NODE: analyze_node | LLM_RESPONSE:
+```json
+{
+  "skills": [
+    {
+      "name": "Java",
+      "importance": 10
+    },
+    {
+      "name": "Python",
+      "importance": 9
+    },
+    {
+      "name": "深度学习",
+      "importance": 8
+    },
+    {
+      "name": "AI",
+      "importance": 7
+    },
+    {
+      "name": "人工智能",
+      "importance": 6
+    },
+    {
+      "name": "架构设计经验",
+      "importance": 5
+    },
+    {
+      "name": "Paddle",
+      "importance": 4
+    },
+    {
+      "name": "Pytorch",
+      "importance": 4
+    },
+    {
+      "name": "Tensorflow",
+      "importance": 4
+    },
+    {
+      "name": "Mxnet",
+      "importance": 4
+    },
+    {
+      "name": "Caffe",
+      "importance": 4
+    },
+    {
+      "name": "大模型训练",
+      "importance": 3
+    },
+    {
+      "name": "LLMs 算法",
+      "importance": 3
+    },
+    {
+      "name": "prompt 工程",
+      "importance": 3
+    },
+    {
+      "name": "RAG 策略",
+      "importance": 3
+    },
+    {
+      "name": "大模型微调",
+      "importance": 3
+    },
+    {
+      "name": "智能 Agent 开发",
+      "importance": 3
+    },
+    {
+      "name": "AIGC",
+      "importance": 2
+    },
+    {
+      "name": "生成式大模型",
+      "importance": 2
+    },
+    {
+      "name": "ToB 领域项目经验",
+      "importance": 1
+    }
+  ]
+}
+```
+==================================================
+[2026-01-19 17:42:45] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+抓取失败：页面为空或停留在空白页。请检查网络或是否触发了验证码。
+==================================================
+[2026-01-19 17:42:54] NODE: analyze_node | LLM_RESPONSE:
+由于您提供的 JD 样本数据内容为：**“抓取失败：页面为空或停留在空白页。请检查网络或是否触发了验证码。”**
+
+该文本中不包含任何关于“Agent开发师”的具体技术要求、工具或技能信息。根据您**“严禁使用内置知识进行猜测，必须完全基于提供的文本进行频率统计”**的指令，我无法生成有效的技能统计和权重计算。
+
+请提供包含具体职位描述（JD）的文本，我将立即为您进行专业分析并返回 JSON 结果。
+
+目前基于空数据的返回结果如下：
+
+```json
+{
+  "skills": [],
+  "status": "error",
+  "message": "提供的输入数据中未包含有效的职位描述文本，无法进行统计分析。"
+}
+```
+==================================================
+[2026-01-19 17:51:50] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 检测到验证码或需要手动登录。
+请按以下步骤操作：
+1. 设置环境变量 HEADLESS=false 并重启服务。
+2. 在弹出的浏览器中手动完成验证/登录。
+3. 确认后，再次运行此程序。
+==================================================
+[2026-01-19 17:55:12] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 检测到验证码或需要手动登录。
+请按以下步骤操作：
+1. 设置环境变量 HEADLESS=false 并重启服务。
+2. 在弹出的浏览器中手动完成验证/登录。
+3. 确认后，再次运行此程序。
+==================================================
+[2026-01-19 17:55:41] NODE: analyze_node | LLM_RESPONSE:
+注意：您提供的“JD 样本数据”内容实际上是爬虫程序在抓取过程中遇到的**系统报错/操作提示**（涉及验证码拦截和环境配置），而非实际的“Agent 开发师”职位描述。
+
+由于指令要求“严禁使用内置知识猜测”且“必须完全基于提供的文本”，以下 JSON 结果仅针对该报错文本中出现的技能和工具进行频率与权重的统计：
+
+```json
+{
+  "skills": [
+    {
+      "name": "验证/登录处理",
+      "importance": 9
+    },
+    {
+      "name": "环境变量设置",
+      "importance": 8
+    },
+    {
+      "name": "HEADLESS配置",
+      "importance": 8
+    },
+    {
+      "name": "浏览器操作",
+      "importance": 7
+    },
+    {
+      "name": "服务重启管理",
+      "importance": 6
+    },
+    {
+      "name": "程序运行调试",
+      "importance": 5
+    }
+  ]
+}
+```
+
+**统计依据说明：**
+1. **验证/登录处理**：在文本头部（ACTION_REQUIRED）和步骤2中多次出现，权重最高。
+2. **环境变量/HEADLESS**：出现在操作步骤的第一项，属于前置核心要求。
+3. **浏览器操作**：出现在步骤2，作为执行工具。
+4. **服务重启/程序运行**：出现在步骤1和步骤3，属于流程性操作。
+==================================================
+[2026-01-19 18:10:12] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 检测到验证码或需要手动登录。
+请按以下步骤操作：
+1. 设置环境变量 HEADLESS=false 并重启服务。
+2. 在弹出的浏览器中手动完成验证/登录。
+3. 确认后，再次运行此程序。
+==================================================
+[2026-01-19 18:10:49] NODE: analyze_node | LLM_RESPONSE:
+注意：您提供的“JD 样本数据”内容实际上是爬虫程序在抓取过程中遇到的**系统报错/操作提示**（涉及验证码拦截和环境配置），而非实际的“Agent 开发师”职位描述。
+
+由于指令要求“严禁使用内置知识猜测”且“必须完全基于提供的文本”，以下 JSON 结果仅针对该报错文本中出现的技能和工具进行频率与权重的统计：
+
+```json
+{
+  "skills": [
+    {
+      "name": "验证/登录处理",
+      "importance": 9
+    },
+    {
+      "name": "环境变量设置",
+      "importance": 8
+    },
+    {
+      "name": "HEADLESS配置",
+      "importance": 8
+    },
+    {
+      "name": "浏览器操作",
+      "importance": 7
+    },
+    {
+      "name": "服务重启管理",
+      "importance": 6
+    },
+    {
+      "name": "程序运行调试",
+      "importance": 5
+    }
+  ]
+}
+```
+
+**统计依据说明：**
+1. **验证/登录处理**：在文本头部（ACTION_REQUIRED）和步骤2中多次出现，权重最高。
+2. **环境变量/HEADLESS**：出现在操作步骤的第一项，属于前置核心要求。
+3. **浏览器操作**：出现在步骤2，作为执行工具。
+4. **服务重启/程序运行**：出现在步骤1和步骤3，属于流程性操作。
+==================================================
+[2026-01-19 18:11:35] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 检测到验证码或需要手动登录。
+请按以下步骤操作：
+1. 设置环境变量 HEADLESS=false 并重启服务。
+2. 在弹出的浏览器中手动完成验证/登录。
+3. 确认后，再次运行此程序。
+==================================================
+[2026-01-19 18:26:37] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 检测到验证码或需要手动登录。
+请按以下步骤操作：
+1. 设置环境变量 HEADLESS=false 并重启服务。
+2. 在弹出的浏览器中手动完成验证/登录。
+3. 确认后，再次运行此程序。
+==================================================
+[2026-01-19 18:27:14] NODE: analyze_node | LLM_RESPONSE:
+您好！作为一名专业的技术猎头，我必须向您指出：您提供的“JD 样本数据”内容并非职位描述（Job Description），而是**爬虫程序在抓取过程中触发反爬机制后的错误提示日志**。
+
+由于您明确要求“**严禁使用内置知识进行猜测**”且“**必须完全基于提供的文本进行统计**”，在当前的文本中无法提取到任何关于“Agent 开发师”的技术栈（如 Python, LangChain, LLM 等）。
+
+如果强行基于您提供的**报错日志文本**进行技能提取，结果如下（这反映的是处理爬虫报错所需的技能）：
+
+```json
+{
+  "skills": [
+    {
+      "name": "环境变量配置 (HEADLESS=false)",
+      "importance": 10
+    },
+    {
+      "name": "服务重启",
+      "importance": 8
+    },
+    {
+      "name": "浏览器手动验证/登录",
+      "importance": 7
+    },
+    {
+      "name": "程序运行调试",
+      "importance": 5
+    }
+  ]
+}
+```
+
+**建议操作：**
+请按照报错提示，在您的爬虫环境中将环境变量 `HEADLESS` 设置为 `false`，在弹出的浏览器中手动完成登录验证。获取到**真实的职位描述文本**后再次提供给我，我将立即为您进行精确的权重分析。
+==================================================
+[2026-01-19 18:30:37] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 抓取环境已被 BOSS 直聘识别或拦截。
+建议解决方法：
+1. 确认已先运行过 login_helper.py 完成登录。
+2. 检查 ./data/mcp-chrome-profile 目录是否被其他浏览器占用。
+3. 尝试手动访问一次官网，并在 main.py 启动时保持浏览器窗口可见。
+==================================================
+[2026-01-19 18:30:52] NODE: analyze_node | LLM_RESPONSE:
+你好！作为一名专业的技术猎头，我已对你提供的“JD样本数据”进行了深度阅读。
+
+**分析结果：**
+你提供的文本内容并非“Agent开发师”的职位描述（JD），而是**爬虫程序抓取失败的错误提示信息**（ACTION_REQUIRED）。该信息指出抓取环境已被“BOSS直聘”拦截，并给出了关于 `login_helper.py`、`mcp-chrome-profile` 和 `main.py` 的排查建议。
+
+由于文本中**完全没有包含**任何关于“Agent开发师”职位的技术栈、工具或技能要求，根据你“严禁使用内置知识进行猜测”的指令，我无法完成频率统计和权重计算。
+
+**建议：**
+请在解决抓取拦截问题并获取到真实的职位描述文本后，再次提供数据。届时我将严格按照以下 JSON 格式为你返回分析结果：
+
+```json
+{
+  "skills": [
+    {
+      "name": "示例技能",
+      "importance": 10
+    }
+  ]
+}
+```
+
+**当前状态：** 待处理（等待有效 JD 数据）。
+==================================================
+[2026-01-19 18:31:52] NODE: fetch_node | JOB: agent开发师
+CONTENT:
+ACTION_REQUIRED: 抓取环境已被 BOSS 直聘识别或拦截。
+建议解决方法：
+1. 确认已先运行过 login_helper.py 完成登录。
+2. 检查 ./data/mcp-chrome-profile 目录是否被其他浏览器占用。
+3. 尝试手动访问一次官网，并在 main.py 启动时保持浏览器窗口可见。
+==================================================
+[2026-01-19 18:32:14] NODE: analyze_node | LLM_RESPONSE:
+你好！作为一名专业的技术猎头，我已对你提供的“JD 样本数据”进行了深度阅读。
+
+经过分析，我必须指出：**你提供的文本内容并非职位描述（JD），而是爬虫程序抓取失败的错误提示（Error Log）。**
+
+该文本显示抓取环境已被 BOSS 直聘拦截，并给出了三条建议解决方法（如运行 `login_helper.py`、检查 `mcp-chrome-profile` 等）。由于文本中**完全没有出现**任何关于“Agent 开发师”的技术栈、工具或技能要求，根据你提出的“严禁使用内置知识猜测”的原则，我无法生成有效的技能权重列表。
+
+为了完成这项任务，**请提供实际的职位描述文本内容**。一旦你提供了包含技术要求的 JD，我将立即为你计算如下格式的结果：
+
+```json
+{
+  "skills": [
+    {
+      "name": "示例技能 (如 LangChain)",
+      "importance": 10
+    }
+  ]
+}
+```
+
+**当前状态：** 待输入有效的 JD 文本。
+==================================================

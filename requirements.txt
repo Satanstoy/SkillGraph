@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-openai
+mcp
+pydantic
+python-dotenv
+playwright
+chromium
